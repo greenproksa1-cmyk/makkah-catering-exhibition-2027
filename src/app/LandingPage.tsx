@@ -13,7 +13,6 @@ import { TargetVisitors } from '@/components/TargetVisitors';
 import { WhyExhibit } from '@/components/WhyExhibit';
 import { BusinessValue } from '@/components/BusinessValue';
 import { EventExperience } from '@/components/EventExperience';
-import { EarlyBirdSection } from '@/components/EarlyBirdSection';
 import { SponsorshipSection } from '@/components/SponsorshipSection';
 import { PartnersSection } from '@/components/PartnersSection';
 import { RegistrationSection } from '@/components/RegistrationSection';
@@ -49,7 +48,6 @@ export function LandingPage({ locale: raw }: { locale: string }) {
         <EventExperience locale={raw} dict={dict} />
         <WhyExhibit locale={raw} dict={dict} />
         <BusinessValue locale={raw} dict={dict} />
-        <EarlyBirdSection locale={raw} dict={dict} />
         <SponsorshipSection locale={raw} dict={dict} />
         <PartnersSection locale={raw} dict={dict} />
         <RegistrationSection locale={raw} dict={dict} />

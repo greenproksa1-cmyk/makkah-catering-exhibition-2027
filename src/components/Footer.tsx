@@ -298,13 +298,13 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
             <p className="text-center text-label-xs text-navy-300 sm:text-start">
               © <span className="tabular">{year}</span> {isAr ? org.nameAr : org.nameEn} — {dict.footer.rights}.
             </p>
-            <p className="max-w-lg text-center text-label-xs leading-relaxed text-navy-400 sm:text-end">
-              {dict.footer.disclaimer}
-            </p>
+            <Link
+              href={`/${locale}/credits`}
+              className="text-[0.7rem] text-navy-500 transition-colors hover:text-navy-200"
+            >
+              {isAr ? 'حقوق الصور' : 'Image credits'}
+            </Link>
           </div>
-          <p className="mt-4 text-center text-[0.65rem] leading-relaxed text-navy-500 sm:text-start">
-            {isAr ? 'صور مكة المكرمة: مساهمو ويكيميديا كومنز (CC BY-SA) · صور الطعام والضيافة: Unsplash.' : 'Makkah photography: Wikimedia Commons contributors (CC BY-SA) · Food and hospitality photography: Unsplash.'}
-          </p>
         </div>
       </div>
     </footer>

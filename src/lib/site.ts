@@ -14,8 +14,8 @@ export function getEventFacts(locale: Locale, dict: Dictionary) {
     alternateName: isAr ? dict.event.wordmarkEn : dict.event.wordmarkAr,
     description: dict.meta.description,
     startDate: '2027-01-10T09:00:00+03:00',
-    endDate: '2027-01-12T18:00:00+03:00',
-    duration: 'P3D',
+    endDate: '2027-01-10T18:00:00+03:00',
+    duration: 'PT9H',
     eventStatus: 'https://schema.org/EventScheduled',
     eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
     type: 'https://schema.org/BusinessEvent',
@@ -44,20 +44,21 @@ export function getEventFacts(locale: Locale, dict: Dictionary) {
   };
 }
 
-export const siteUrl = (() => {
+const PRODUCTION_SITE = 'https://expomakkah.com';
+
+function resolveSiteUrl(): string {
+  const clean = (value: string) => value.replace(/\/$/, '');
+  const isVercelHost = (value: string) => /\.vercel\.app(\/|$)/.test(value);
+  const onProduction = process.env.VERCEL_ENV === 'production';
+
   const fromEnv = process.env.NEXT_PUBLIC_SITE_URL;
-  if (fromEnv && /^https?:\/\//.test(fromEnv)) {
-    return fromEnv.replace(/\/$/, '');
+  if (fromEnv && /^https?:\/\//.test(fromEnv) && !(onProduction && isVercelHost(fromEnv))) {
+    return clean(fromEnv);
   }
-  // The stable production domain Vercel assigns to the project. Prefer it over
-  // VERCEL_URL, which changes with every deployment and would make canonical
-  // and Open Graph URLs drift.
-  const production = process.env.VERCEL_PROJECT_PRODUCTION_URL;
-  if (production) {
-    return `https://${production}`.replace(/\/$/, '');
-  }
-  if (process.env.VERCEL_URL) {
-    return `https://${process.env.VERCEL_URL}`.replace(/\/$/, '');
-  }
+  // Production always uses the real domain, never the *.vercel.app host.
+  if (onProduction) return PRODUCTION_SITE;
+  if (process.env.VERCEL_URL) return clean(`https://${process.env.VERCEL_URL}`);
   return 'http://localhost:3000';
-})();
+}
+
+export const siteUrl = resolveSiteUrl();

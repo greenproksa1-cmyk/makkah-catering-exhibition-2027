@@ -1,8 +1,8 @@
-# معرض مكة للإعاشة والتموين 2027
+# منتدى مكة للإعاشة والتموين الغذائي 2027
 
-موقع تعريفي رسمي لمعرض مكة للإعاشة والتموين 2027 — منصة الأعمال المتخصصة في قطاع الإعاشة والضيافة وتجهيزات المطابخ، تُقام في قلب مكة المكرمة.
+موقع تعريفي رسمي لمنتدى مكة للإعاشة والتموين الغذائي 2027 — منصة الأعمال المتخصصة في قطاع الإعاشة والضيافة وتجهيزات المطابخ، تُقام في قلب مكة المكرمة.
 
-**Makkah Catering & Food Supply Exhibition 2027** — a bilingual (Arabic / English) marketing site for the catering, food supply and hospitality exhibition in Makkah.
+**Makkah Catering & Food Supply Forum 2027** — a bilingual (Arabic / English) marketing site for the catering, food supply and hospitality forum in Makkah.
 
 ---
 
@@ -10,7 +10,7 @@
 
 | | |
 |---|---|
-| **Dates** | 10 – 12 January 2027 · 2 – 4 Sha'ban 1448 |
+| **Dates** | Sunday 10 January 2027 · 2 Sha'ban 1448 |
 | **Venue** | Hilton Makkah Convention Hall, Makkah, Saudi Arabia |
 | **Organiser** | Green Projects (قرين بروجكتس) |
 | **Early-bird offer** | 30% off until 15 November 2026 — 1,600 SAR/m² instead of 2,285 SAR/m² |
@@ -22,7 +22,7 @@
 
 - **Bilingual, RTL-first** — Arabic is the default locale with a full English mirror. Every string lives in the dictionary; no copy is hard-coded in components.
 - **Pine, champagne and ivory identity** — royal pine green (`#0B2B21 → #123B2C`), champagne gold (`#D4AF37`) and warm ivory (`#FBF7EE`), with Makkah arch motifs, eight-point stars and editorial asymmetry.
-- **13 single-page sections** — hero, introduction, importance of location, idea & timing, objectives, exhibition sectors, target visitors, event experience, why exhibit, value of participation, early-bird pricing (with live calculator), partners, registration.
+- **13 single-page sections** — hero, introduction, importance of location, idea & timing, objectives, forum sectors, target visitors, event experience, why exhibit, value of participation, early-bird pricing (with live calculator), partners, registration.
 - **Makkah and catering photography** — full-bleed Kaaba hero, Masjid al-Haram arches, Makkah Clock Tower, chef and buffet imagery, with parallax and arch crops.
 - **Live early-bird calculator** — enter a stand area (m²) to compare the early-bird and regular totals and see the saving.
 - **Accessible interactions** — keyboard-friendly tabs, `aria-current` navigation, reduced-motion support, visible focus states.
@@ -110,7 +110,19 @@ Makkah photography is sourced from **Wikimedia Commons** and is used under the C
 
 Food, chef and hospitality photography is sourced from **Unsplash** under the Unsplash licence.
 
-If you replace any photograph, update this section and keep the licence and attribution with the new asset.
+Attribution is shown to visitors on the `/ar/credits` and `/en/credits` pages, linked discreetly from the footer.
+
+If you replace any photograph, update this section and the credits page, and keep the licence and attribution with the new asset.
+
+## Registration email delivery
+
+`/api/register` forwards every exhibitor inquiry to the team inbox through Resend. Set these environment variables in Vercel (Production + Preview):
+
+- `RESEND_API_KEY` — from resend.com
+- `REGISTER_NOTIFY_EMAIL` — inbox that receives inquiries (comma-separated for several)
+- `REGISTER_FROM_EMAIL` — optional, defaults to `onboarding@resend.dev`; use a verified domain sender in production
+
+Without them the endpoint still accepts submissions and logs a warning, but nothing reaches an inbox.
 
 ---
 

@@ -5,6 +5,7 @@ import { useRef } from 'react';
 import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion';
 import type { Locale } from '@/lib/i18n';
 import type { Dictionary } from '@/lib/types';
+import { visitorRegisterUrl } from '@/lib/visitor';
 import { Countdown } from './Countdown';
 import { StatFigure } from './CountUp';
 import { Marquee } from './ui/Marquee';
@@ -155,7 +156,7 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
               </p>
               <span aria-hidden="true" className="hidden h-px w-12 bg-gold-500/50 sm:block" />
               <p className="text-label-2xs font-semibold text-gold-200/90">
-                {isAr ? '10 – 12 يناير 2027' : '10 – 12 January 2027'}
+                {isAr ? 'الأحد 10 يناير 2027' : 'Sunday 10 January 2027'}
               </p>
             </motion.div>
 
@@ -172,7 +173,7 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
               <a href="#register" className="btn btn-accent px-8 py-4 text-body-sm">
                 {dict.hero.ctaPrimary}
               </a>
-              <a href="#register" className="btn btn-ghost-dark px-8 py-4 text-body-sm">
+              <a href={visitorRegisterUrl(locale)} className="btn btn-ghost-dark px-8 py-4 text-body-sm">
                 {dict.hero.ctaSecondary}
               </a>
             </motion.div>
@@ -226,12 +227,6 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
               <Countdown targetISO={dict.event.startISO} dict={dict} locale={locale} tone="dark" />
             </div>
 
-            <div className="mt-5 flex items-center justify-between gap-3 rounded-full border border-gold-400/25 bg-gold-500/10 px-4 py-2.5">
-              <span className="text-label-2xs font-bold text-gold-200">{dict.earlyBird.badge}</span>
-              <span className="text-label-2xs text-white/65">
-                {isAr ? 'حتى 15 نوفمبر 2026' : 'until 15 Nov 2026'}
-              </span>
-            </div>
           </motion.div>
         </div>
 

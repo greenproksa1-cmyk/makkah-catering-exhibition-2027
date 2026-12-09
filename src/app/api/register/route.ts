@@ -1,4 +1,4 @@
-﻿import { NextResponse, type NextRequest } from 'next/server';
+import { NextResponse, type NextRequest } from 'next/server';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -72,17 +72,82 @@ export async function POST(request: NextRequest) {
     },
   };
 
-  // ---------------------------------------------------------------------------
-  // TODO: forward `record` to your CRM / email / spreadsheet here.
-  // ---------------------------------------------------------------------------
-  console.log('[registration]', JSON.stringify(record));
-
   // Honeypot: bots fill hidden fields; pretend success, drop silently.
-  if (submission.company.toLowerCase() === 'http://') {
+  if ((submission.company ?? '').toLowerCase() === 'http://') {
     return NextResponse.json({ ok: true });
   }
 
+  const delivered = await notifyByEmail(record);
+  if (delivered === 'failed') {
+    return NextResponse.json({ ok: false, error: 'delivery_failed' }, { status: 502 });
+  }
+  if (delivered === 'not_configured') {
+    // The submission is only in the server log. Set RESEND_API_KEY and
+    // REGISTER_NOTIFY_EMAIL in Vercel so every inquiry reaches an inbox.
+    console.error('[registration] email delivery is not configured; submission kept in log only');
+  }
+  console.log('[registration]', JSON.stringify(record));
+
   return NextResponse.json({ ok: true, id: `reg_${Date.now().toString(36)}` }, { status: 201 });
+}
+
+type DeliveryResult = 'sent' | 'failed' | 'not_configured';
+
+const LABELS: Record<string, string> = {
+  company: 'Company',
+  contact: 'Contact person',
+  name: 'Name',
+  jobTitle: 'Job title',
+  email: 'Email',
+  phone: 'Phone',
+  sector: 'Sector',
+  boothSize: 'Booth size',
+  category: 'Category',
+  message: 'Message',
+};
+
+function escapeHtml(value: string): string {
+  return value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+/** Sends the inquiry to the team inbox through Resend (plain HTTPS, no extra package). */
+async function notifyByEmail(record: {
+  type: string;
+  locale: string;
+  receivedAt: string;
+  data: Record<string, string>;
+}): Promise<DeliveryResult> {
+  const apiKey = process.env.RESEND_API_KEY;
+  const to = process.env.REGISTER_NOTIFY_EMAIL;
+  if (!apiKey || !to) return 'not_configured';
+
+  const from = process.env.REGISTER_FROM_EMAIL || 'Makkah Forum <onboarding@resend.dev>';
+  const kind = record.type === 'exhibit' ? 'Exhibitor / sponsor inquiry' : 'Visitor registration';
+  const rows = Object.entries(record.data)
+    .filter(([, value]) => value)
+    .map(
+      ([key, value]) =>
+        `<tr><td style="padding:4px 12px 4px 0;color:#555">${escapeHtml(LABELS[key] ?? key)}</td><td style="padding:4px 0"><strong>${escapeHtml(value)}</strong></td></tr>`,
+    )
+    .join('');
+  const replyTo = record.data.email && EMAIL_RE.test(record.data.email) ? record.data.email : undefined;
+
+  try {
+    const response = await fetch('https://api.resend.com/emails', {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        from,
+        to: to.split(',').map((item) => item.trim()).filter(Boolean),
+        reply_to: replyTo,
+        subject: `${kind} - ${record.data.company || record.data.name || 'new'}`,
+        html: `<div style="font-family:Arial,sans-serif"><h2>${kind}</h2><p>Language: ${escapeHtml(record.locale)} | Received: ${escapeHtml(record.receivedAt)}</p><table>${rows}</table></div>`,
+      }),
+    });
+    return response.ok ? 'sent' : 'failed';
+  } catch {
+    return 'failed';
+  }
 }
 
 export async function GET() {

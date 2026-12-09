@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { motion, useReducedMotion } from 'framer-motion';
 import type { Locale } from '@/lib/i18n';
 import type { Dictionary } from '@/lib/types';
+import { visitorRegisterUrl } from '@/lib/visitor';
 import { cn } from '@/lib/cn';
 import { Section, SectionTitle } from './ui/Section';
 import { Reveal } from './ui/Motion';
@@ -239,6 +240,17 @@ export function RegistrationSection({ locale, dict }: { locale: Locale; dict: Di
             {(['exhibit', 'visitor'] as FormMode[]).map((tab) => {
               const selected = mode === tab;
               const label = isAr ? dict.register.tabs[tab] : dict.register.tabs[`${tab}En` as 'exhibitEn' | 'visitorEn'];
+              if (tab === 'visitor') {
+                return (
+                  <a
+                    key={tab}
+                    href={visitorRegisterUrl(locale)}
+                    className="relative rounded-full px-6 py-2.5 text-body-xs font-bold text-white/70 transition-colors duration-300 hover:text-white"
+                  >
+                    {label}
+                  </a>
+                );
+              }
               return (
                 <button
                   key={tab}

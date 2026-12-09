@@ -21,7 +21,6 @@ const NAV_IDS = [
   'visitors',
   'experience',
   'business-value',
-  'early-bird',
   'sponsorship',
   'partners',
   'register',

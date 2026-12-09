@@ -21,32 +21,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       },
     });
 
-    // The profile's major chapters, all anchors on the same page.
-    for (const anchor of [
-      'introduction',
-      'market',
-      'themes',
-      'objectives',
-      'ecosystem',
-      'visitors',
-      'business-value',
-      'experience',
-      'sponsorship',
-      'register',
-    ]) {
-      entries.push({
-        url: `${siteUrl}/${locale}#${anchor}`,
-        lastModified,
-        changeFrequency: 'monthly',
-        priority: 0.6,
-        alternates: {
-          languages: {
-            ar: `${siteUrl}/ar#${anchor}`,
-            en: `${siteUrl}/en#${anchor}`,
-          },
-        },
-      });
-    }
   }
 
   // The partners page is a real route of its own, not an anchor.

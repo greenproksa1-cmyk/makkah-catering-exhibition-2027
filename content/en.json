@@ -5,7 +5,7 @@
     "dir": "ltr",
     "shortEventName": "Makkah Catering & Food Supply Forum 2027",
     "title": "Makkah Catering & Food Supply Forum 2027 | Hilton Makkah Convention Hall",
-    "description": "A specialised forum and conference for catering, food supply and hospitality, connecting food and beverage suppliers and kitchen equipment providers with Makkah hotels, catering companies and Hajj and Umrah missions. 10–12 January 2027, Hilton Makkah Convention Hall, Saudi Arabia.",
+    "description": "A specialised forum and conference for catering, food supply and hospitality, connecting food and beverage suppliers and kitchen equipment providers with Makkah hotels, catering companies and Hajj and Umrah missions. Sunday 10 January 2027, Hilton Makkah Convention Hall, Saudi Arabia.",
     "keywords": "Makkah forum, catering, food supply, hospitality, Makkah hotels, kitchen equipment, food and beverage, Hajj and Umrah, Saudi Arabia, 2027, forum and conference"
   },
   "event": {
@@ -14,17 +14,17 @@
     "wordmarkAr": "منتدى مكة للإعاشة والتموين الغذائي",
     "wordmarkEn": "Makkah Catering & Food Supply Forum",
     "tagline": "From the heart of Makkah to the world's hospitality table",
-    "dateLineAr": "10 – 12 يناير 2027",
-    "dateLineEn": "10 – 12 January 2027",
+    "dateLineAr": "الأحد 10 يناير 2027",
+    "dateLineEn": "Sunday 10 January 2027",
     "placeAr": "مكة المكرمة، المملكة العربية السعودية",
     "placeEn": "Makkah, Kingdom of Saudi Arabia",
-    "durationAr": "ثلاثة أيام",
-    "durationEn": "Three Days",
-    "dateLineFullAr": "10 – 12 يناير 2027 | 2 – 4 شعبان 1448 | هيلتون مكة للمؤتمرات",
-    "dateLineFullEn": "10 – 12 January 2027 | 2 – 4 Sha'ban 1448 | Hilton Makkah Convention Hall",
+    "durationAr": "يوم واحد",
+    "durationEn": "One Day",
+    "dateLineFullAr": "الأحد 10 يناير 2027 | 2 شعبان 1448 | هيلتون مكة للمؤتمرات",
+    "dateLineFullEn": "Sunday 10 January 2027 | 2 Sha'ban 1448 | Hilton Makkah Convention Hall",
     "startISO": "2027-01-10T09:00:00+03:00",
-    "endISO": "2027-01-12T18:00:00+03:00",
-    "isoDuration": "P3D",
+    "endISO": "2027-01-10T18:00:00+03:00",
+    "isoDuration": "PT9H",
     "heroTitleAr": "منتدى مكة للإعاشة والتموين الغذائي 2027",
     "heroTitleEn": "Makkah Catering & Food Supply Forum 2027",
     "heroKickerAr": "منصة الإعاشة والضيافة في قلب مكة المكرمة",
@@ -133,9 +133,9 @@
     "ctaSecondary": "Register as visitor",
     "stats": [
       {
-        "value": 3,
+        "value": 1,
         "suffix": "",
-        "label": "Business days"
+        "label": "Business day"
       },
       {
         "value": 2,
@@ -722,32 +722,6 @@
       }
     ]
   },
-  "earlyBird": {
-    "eyebrow": "Early-bird offer",
-    "eyebrowEn": "EARLY-BIRD OFFER",
-    "title": "30% off forum space until 15 November 2026",
-    "lead": "Book your space before the offer ends and benefit from the founding rate. Every square metre is priced at the early-bird rate for all stand sizes.",
-    "badge": "30% OFF",
-    "discountPercent": 30,
-    "earlyPrice": 1600,
-    "regularPrice": 2285,
-    "deadline": "Offer ends 15 November 2026",
-    "earlyLabel": "Early-bird rate",
-    "regularLabel": "Regular rate",
-    "savingLabel": "You save",
-    "areaLabel": "Stand area (m²)",
-    "calcTitle": "Calculate your participation cost",
-    "calcHint": "Enter your stand area or pick one of the quick sizes.",
-    "currency": "SAR / m²",
-    "cta": "Book at the early-bird rate",
-    "note": "Prices exclude VAT. Rates are locked when the booking is confirmed and the first payment is made before 15 November 2026.",
-    "quickAreas": [
-      9,
-      18,
-      36,
-      72
-    ]
-  },
   "location": {
     "eyebrow": "Location",
     "eyebrowEn": "LOCATION",
@@ -777,8 +751,8 @@
     "venueTba": "Hilton Makkah Convention Hall",
     "venueNote": "A fully equipped convention hall in the central zone, with high operational flexibility and hospitality services befitting forum visitors.",
     "datesTitle": "Dates",
-    "startDate": "10 – 12 January 2027",
-    "duration": "Three days | 2 – 4 Sha'ban 1448",
+    "startDate": "Sunday 10 January 2027",
+    "duration": "One day | 2 Sha'ban 1448",
     "mapLabel": "Approximate location of Makkah and the central zone"
   },
   "register": {
@@ -796,7 +770,7 @@
       "title": "Book your space",
       "subtitle": "For companies wishing to participate as exhibitors",
       "submit": "Send booking request",
-      "note": "Our team will contact you to confirm the space and final price under the early-bird offer.",
+      "note": "Our team will contact you to confirm the space and the final price.",
       "fields": {
         "company": "Company name",
         "contact": "Contact name",
@@ -911,8 +885,7 @@
     "locationTitle": "Location",
     "languageTitle": "Language",
     "rights": "All rights reserved",
-    "madeWith": "Organised and led by",
-    "disclaimer": "All information, dates and prices are subject to update; the final offer is confirmed upon booking. Forum details are updated regularly."
+    "madeWith": "Organised and led by"
   },
   "partners": {
     "eyebrow": "Partners",

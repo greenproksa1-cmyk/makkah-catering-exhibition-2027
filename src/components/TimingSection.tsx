@@ -20,10 +20,10 @@ export function TimingSection({ locale, dict }: { locale: Locale; dict: Dictiona
     {
       number: '02',
       period: isAr ? 'المنتدى' : 'The Forum',
-      date: isAr ? '10 – 12 يناير 2027' : '10 – 12 January 2027',
+      date: isAr ? 'الأحد 10 يناير 2027' : 'Sunday 10 January 2027',
       body: isAr
-        ? 'ثلاثة أيام من اللقاءات المباشرة بين صنّاع القرار والموردين في قلب مكة المكرمة.'
-        : 'Three days of direct meetings between decision-makers and suppliers in the heart of Makkah.',
+        ? 'يوم واحد من اللقاءات المباشرة بين صنّاع القرار والموردين في قلب مكة المكرمة.'
+        : 'One day of direct meetings between decision-makers and suppliers in the heart of Makkah.',
     },
     {
       number: '03',
