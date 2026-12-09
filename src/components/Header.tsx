@@ -7,6 +7,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import type { Locale } from '@/lib/i18n';
 import type { Dictionary } from '@/lib/types';
+import { visitorRegisterUrl } from '@/lib/visitor';
 import { cn } from '@/lib/cn';
 import { useActiveSection, useScrolledPast } from '@/hooks/useScrollState';
 import { LanguageSwitcher } from './LanguageSwitcher';
@@ -150,10 +151,10 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
                 className="h-11 w-auto drop-shadow-[0_1px_6px_rgba(0,0,0,0.18)]"
               />
             </span>
-            <span className="min-w-0 leading-none">
+            <span className="min-w-0">
               <span
                 className={cn(
-                  'block truncate font-display text-[1.18rem] font-bold sm:text-[1.35rem]',
+                  'block truncate pb-0.5 font-display text-[1.18rem] font-bold leading-[1.35] sm:text-[1.35rem]',
                   light ? 'text-navy-900' : 'text-white',
                 )}
               >
@@ -161,7 +162,7 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
               </span>
               <span
                 className={cn(
-                  'mt-1 block truncate font-sans text-[0.6rem] font-semibold uppercase tracking-[0.16em]',
+                  'mt-1 block truncate font-sans text-[0.6rem] font-semibold uppercase leading-[1.7] tracking-[0.16em]',
                   light ? 'text-gold-700' : 'text-gold-200/80',
                 )}
               >
@@ -219,12 +220,23 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
               className="hidden sm:inline-flex"
             />
 
-            <Link
-              href={registerHref}
-              className="btn btn-accent hidden px-5 py-2.5 text-label-xs sm:inline-flex"
-            >
-              {dict.nav.cta}
-            </Link>
+            <div className="hidden items-center gap-2.5 sm:flex">
+              <a
+                href={visitorRegisterUrl(locale)}
+                className="btn btn-accent px-5 py-2.5 text-label-xs"
+              >
+                {dict.hero.ctaSecondary}
+              </a>
+              <Link
+                href={registerHref}
+                className={cn(
+                  'btn px-5 py-2.5 text-label-xs',
+                  light ? 'btn-outline' : 'btn-ghost-dark',
+                )}
+              >
+                {dict.nav.cta}
+              </Link>
+            </div>
 
             <button
               type="button"
@@ -312,11 +324,11 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
               </ul>
             </nav>
 
-            <Link href={registerHref} className="btn btn-accent mt-8 w-full">
-              {dict.nav.cta}
-            </Link>
-            <Link href={registerHref} className="btn btn-ghost-dark mt-3 w-full">
+            <a href={visitorRegisterUrl(locale)} className="btn btn-accent mt-8 w-full">
               {isAr ? dict.register.tabs.visitor : dict.register.tabs.visitorEn}
+            </a>
+            <Link href={registerHref} className="btn btn-ghost-dark mt-3 w-full">
+              {dict.nav.cta}
             </Link>
 
             <div className="mt-8 flex items-center justify-between gap-4 border-t border-white/10 pt-6">

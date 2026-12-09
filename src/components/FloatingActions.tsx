@@ -5,6 +5,7 @@ import { useEffect, useState } from 'react';
 import type { Locale } from '@/lib/i18n';
 import type { Dictionary } from '@/lib/types';
 import { cn } from '@/lib/cn';
+import { visitorRegisterUrl } from '@/lib/visitor';
 
 function WhatsAppGlyph({ className }: { className?: string }) {
   return (
@@ -93,8 +94,8 @@ export function FloatingActions({
 
       {/* Mobile: sticky bottom CTA bar (leaves room for the WhatsApp bubble). */}
       <div className="fixed inset-x-0 bottom-0 z-40 border-t border-gold-500/25 bg-navy-950/95 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur-xl md:hidden">
-        <a href="#register" className="btn btn-accent w-full py-3 text-body-sm">
-          {dict.hero.ctaPrimary}
+        <a href={visitorRegisterUrl(locale)} className="btn btn-accent w-full py-3 text-body-sm">
+          {dict.hero.ctaSecondary}
         </a>
       </div>
 

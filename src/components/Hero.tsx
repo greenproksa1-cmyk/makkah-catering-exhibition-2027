@@ -170,11 +170,11 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
             </motion.p>
 
             <motion.div {...rise(0.32)} className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
-              <a href="#register" className="btn btn-accent px-8 py-4 text-body-sm">
-                {dict.hero.ctaPrimary}
-              </a>
-              <a href={visitorRegisterUrl(locale)} className="btn btn-ghost-dark px-8 py-4 text-body-sm">
+              <a href={visitorRegisterUrl(locale)} className="btn btn-accent px-8 py-4 text-body-sm">
                 {dict.hero.ctaSecondary}
+              </a>
+              <a href="#register" className="btn btn-ghost-dark px-8 py-4 text-body-sm">
+                {dict.hero.ctaPrimary}
               </a>
             </motion.div>
 

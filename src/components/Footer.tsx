@@ -236,7 +236,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
               sizes="220px"
               className="h-auto w-[190px]"
             />
-            <p className="mt-5 border-t border-white/10 pt-4 font-display text-body-md italic leading-relaxed text-gold-200/80">
+            <p dir="ltr" className="mt-5 border-t border-white/10 pt-4 text-start font-sans text-body-sm not-italic leading-relaxed tracking-wide text-gold-200/80">
               {dict.event.tagline}
             </p>
           </div>
