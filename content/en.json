@@ -5,7 +5,7 @@
     "dir": "ltr",
     "shortEventName": "Makkah Catering & Food Supply Forum 2027",
     "title": "Makkah Catering & Food Supply Forum 2027 | Hilton Makkah Convention Hall",
-    "description": "A specialised forum and conference for catering, food supply and hospitality, connecting food and beverage suppliers and kitchen equipment providers with Makkah hotels, catering companies and Hajj and Umrah missions. Sunday 10 January 2027, Hilton Makkah Convention Hall, Saudi Arabia.",
+    "description": "A specialised forum and conference for catering, food supply and hospitality, connecting food and beverage suppliers and kitchen equipment providers with Makkah hotels, catering companies and Hajj and Umrah missions. Sunday to Tuesday, 10–12 January 2027, Hilton Makkah Convention Hall, Saudi Arabia.",
     "keywords": "Makkah forum, catering, food supply, hospitality, Makkah hotels, kitchen equipment, food and beverage, Hajj and Umrah, Saudi Arabia, 2027, forum and conference"
   },
   "event": {
@@ -14,17 +14,16 @@
     "wordmarkAr": "منتدى مكة للإعاشة والتموين الغذائي",
     "wordmarkEn": "Makkah Catering & Food Supply Forum",
     "tagline": "From the heart of Makkah to the world's hospitality table",
-    "dateLineAr": "الأحد 10 يناير 2027",
-    "dateLineEn": "Sunday 10 January 2027",
+    "dateLineAr": "١٠ إلى ١٢ يناير ٢٠٢٧",
+    "dateLineEn": "10–12 January 2027",
     "placeAr": "مكة المكرمة، المملكة العربية السعودية",
     "placeEn": "Makkah, Kingdom of Saudi Arabia",
-    "durationAr": "يوم واحد",
-    "durationEn": "One Day",
-    "dateLineFullAr": "الأحد 10 يناير 2027 | 2 شعبان 1448 | هيلتون مكة للمؤتمرات",
-    "dateLineFullEn": "Sunday 10 January 2027 | 2 Sha'ban 1448 | Hilton Makkah Convention Hall",
+    "durationAr": "ثلاثة أيام",
+    "durationEn": "Three Days",
+    "dateLineFullAr": "١٠ إلى ١٢ يناير ٢٠٢٧، من الأحد إلى الثلاثاء | 2–4 شعبان 1448 | هيلتون مكة للمؤتمرات",
+    "dateLineFullEn": "10–12 January 2027, Sunday to Tuesday | 2–4 Sha'ban 1448 | Hilton Makkah Convention Hall",
     "startISO": "2027-01-10T09:00:00+03:00",
-    "endISO": "2027-01-10T18:00:00+03:00",
-    "isoDuration": "PT9H",
+    "endISO": "2027-01-12",
     "heroTitleAr": "منتدى مكة للإعاشة والتموين الغذائي 2027",
     "heroTitleEn": "Makkah Catering & Food Supply Forum 2027",
     "heroKickerAr": "منصة الإعاشة والضيافة في قلب مكة المكرمة",
@@ -123,7 +122,7 @@
     "scrollHint": "Scroll to explore"
   },
   "hero": {
-    "countdownLabel": "Countdown to the forum",
+    "countdownLabel": "Countdown to opening",
     "days": "Days",
     "hours": "Hours",
     "minutes": "Minutes",
@@ -133,9 +132,9 @@
     "ctaSecondary": "Register as visitor",
     "stats": [
       {
-        "value": 1,
+        "value": 3,
         "suffix": "",
-        "label": "Business day"
+        "label": "Forum days"
       },
       {
         "value": 2,
@@ -200,7 +199,7 @@
     "eyebrow": "The idea and timing",
     "eyebrowEn": "THE IDEA AND TIMING",
     "title": "Timed ahead of the season, so contracts are signed on time",
-    "lead": "The Forum is held at the beginning of Sha’ban (10 January 2027) — the final window before the Ramadan and Hajj seasons, when catering contracts and operating budgets for millions of meals are decided.",
+    "lead": "The Forum is held at the beginning of Sha’ban (10–12 January 2027) — the final window before the Ramadan and Hajj seasons, when catering contracts and operating budgets for millions of meals are decided.",
     "pills": [
       {
         "id": "1",
@@ -751,8 +750,8 @@
     "venueTba": "Hilton Makkah Convention Hall",
     "venueNote": "A fully equipped convention hall in the central zone, with high operational flexibility and hospitality services befitting forum visitors.",
     "datesTitle": "Dates",
-    "startDate": "Sunday 10 January 2027",
-    "duration": "One day | 2 Sha'ban 1448",
+    "startDate": "10–12 January 2027, Sunday to Tuesday",
+    "duration": "Three days | 2–4 Sha'ban 1448",
     "mapLabel": "Approximate location of Makkah and the central zone"
   },
   "register": {

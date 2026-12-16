@@ -10,7 +10,7 @@ import { Countdown } from './Countdown';
 import { StatFigure } from './CountUp';
 import { Marquee } from './ui/Marquee';
 import { StarMark } from './ui/Ornament';
-import { IconCalendar, IconCompass, IconTarget } from './ui/Icons';
+import { IconCalendar, IconCompass } from './ui/Icons';
 
 function splitTitle(title: string, isAr: boolean) {
   const year = title.match(/\b(20\d{2})\b/)?.[1] ?? '';
@@ -56,19 +56,9 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
 
   const meta = [
     {
-      key: 'date',
-      Icon: IconCalendar,
-      value: isAr ? dict.event.dateLineAr : dict.event.dateLineEn,
-    },
-    {
       key: 'place',
       Icon: IconCompass,
       value: isAr ? dict.event.placeAr : dict.event.placeEn,
-    },
-    {
-      key: 'span',
-      Icon: IconTarget,
-      value: isAr ? dict.event.durationAr : dict.event.durationEn,
     },
   ];
 
@@ -146,7 +136,7 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
               )}
             </motion.h1>
 
-            <motion.div {...rise(0.18)} className="mt-5 flex flex-wrap items-center gap-4">
+            <motion.div {...rise(0.18)} className="mt-5">
               <p
                 lang={isAr ? 'en' : 'ar'}
                 dir={isAr ? 'ltr' : 'rtl'}
@@ -154,10 +144,17 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
               >
                 {subtitle}
               </p>
-              <span aria-hidden="true" className="hidden h-px w-12 bg-gold-500/50 sm:block" />
-              <p className="text-label-2xs font-semibold text-gold-200/90">
-                {isAr ? 'الأحد 10 يناير 2027' : 'Sunday 10 January 2027'}
-              </p>
+              <div className="mt-5 inline-flex max-w-full items-center gap-3 rounded-xl border border-gold-400/35 bg-navy-950/60 px-4 py-3 sm:gap-4 sm:px-5">
+                <IconCalendar aria-hidden="true" width={22} height={22} className="shrink-0 text-gold-400" />
+                <div>
+                  <p className="font-display text-[1.25rem] font-bold leading-tight text-gold-200 sm:text-[1.55rem]">
+                    {isAr ? dict.event.dateLineAr : dict.event.dateLineEn}
+                  </p>
+                  <p className="mt-1 text-body-sm font-semibold text-white/85">
+                    {isAr ? '٣ أيام، من الأحد إلى الثلاثاء' : 'Three days, Sunday to Tuesday'}
+                  </p>
+                </div>
+              </div>
             </motion.div>
 
             <motion.p

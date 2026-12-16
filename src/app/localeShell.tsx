@@ -120,7 +120,6 @@ export function EventJsonLd({ locale }: { locale: Locale }) {
         type: facts.type,
         startDate: facts.startDate,
         endDate: facts.endDate,
-        duration: facts.duration,
         url: `${siteUrl}/${locale}`,
         inLanguage: locale,
         image: [`${siteUrl}/images/design/makkah-pilgrims.jpg`],
