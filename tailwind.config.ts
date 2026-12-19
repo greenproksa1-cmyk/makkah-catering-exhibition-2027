@@ -9,20 +9,20 @@ const config: Config = {
       ),
       colors: {
         /* Legacy utility names are kept so the theme can be swapped without
-           changing components or their behavior. `navy` is the teal ladder;
+           changing components or their behavior. `navy` is the warm maroon ladder;
            `gold` and `orange` are the Marafid warm accents. */
         navy: {
-          50: '#EDF8F4',
-          100: '#D8F0E9',
-          200: '#BBE4D9',
-          300: '#8FD1C0',
-          400: '#62AF9C',
-          500: '#438574',
-          600: '#276D5D',
-          700: '#14574A',
-          800: '#10453D',
-          900: '#09352D',
-          950: '#082C25',
+          50: '#FCF5F2',
+          100: '#F8E3DB',
+          200: '#F1C7B7',
+          300: '#EEB49D',
+          400: '#D99078',
+          500: '#B85C48',
+          600: '#A04339',
+          700: '#98351F',
+          800: '#742233',
+          900: '#631429',
+          950: '#631429',
         },
         orange: {
           50: '#FFF5F0',
@@ -60,16 +60,11 @@ const config: Config = {
           maroon: '#631429',
         },
         surface: {
-          DEFAULT: '#F5FBF8',
-          2: '#E9F5EF',
-          3: '#DBEFE7',
-          alt: '#E9F5EF',
+          DEFAULT: '#FFFFFF',
+          2: '#FBF0EB',
+          3: '#F7E3DA',
+          alt: '#FBF0EB',
           subtle: 'rgba(255, 255, 255, 0.06)',
-        },
-        'green-brand': {
-          DEFAULT: '#017C64',
-          dark: '#115C4F',
-          light: '#1F997D',
         },
         accent: {
           gold: '#D1693A',
@@ -119,14 +114,14 @@ const config: Config = {
       },
       boxShadow: {
         glow: '0 0 0 1px rgba(209, 105, 58,0.32), 0 24px 70px -20px rgba(209, 105, 58,0.35)',
-        card: '0 1px 2px rgba(8, 44, 37,0.05), 0 20px 45px -26px rgba(8, 44, 37,0.35)',
-        'card-lg': '0 2px 4px rgba(8, 44, 37,0.06), 0 50px 90px -46px rgba(8, 44, 37,0.45)',
-        header: '0 1px 0 rgba(209, 105, 58,0.16), 0 16px 45px -22px rgba(8, 44, 37,0.45)',
-        gold: '0 18px 50px -24px rgba(31, 153, 125,0.55)',
+        card: '0 1px 2px rgba(99, 20, 41,0.05), 0 20px 45px -26px rgba(99, 20, 41,0.35)',
+        'card-lg': '0 2px 4px rgba(99, 20, 41,0.06), 0 50px 90px -46px rgba(99, 20, 41,0.45)',
+        header: '0 1px 0 rgba(209, 105, 58,0.16), 0 16px 45px -22px rgba(99, 20, 41,0.45)',
+        gold: '0 18px 50px -24px rgba(152, 53, 31,0.55)',
       },
       backgroundImage: {
         'grid-light':
-          'linear-gradient(to right, rgba(1, 124, 100,0.06) 1px, transparent 1px), linear-gradient(to bottom, rgba(1, 124, 100,0.06) 1px, transparent 1px)',
+          'linear-gradient(to right, rgba(152, 53, 31,0.06) 1px, transparent 1px), linear-gradient(to bottom, rgba(152, 53, 31,0.06) 1px, transparent 1px)',
         'grid-dark':
           'linear-gradient(to right, rgba(255,255,255,0.045) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.045) 1px, transparent 1px)',
       },

@@ -108,7 +108,7 @@ export function Introduction({ locale, dict }: { locale: Locale; dict: Dictionar
             </figure>
           </div>
 
-          <figure className="absolute -bottom-10 -end-6 hidden w-40 overflow-hidden rounded-2xl border-4 border-[#F5FBF8] shadow-card-lg sm:block lg:w-48">
+          <figure className="absolute -bottom-10 -end-6 hidden w-40 overflow-hidden rounded-2xl border-4 border-[#FFFFFF] shadow-card-lg sm:block lg:w-48">
             <div className="relative aspect-[4/5] w-full bg-surface-alt">
               <Image
                 src="/images/design/catering-buffet.jpg"

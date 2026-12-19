@@ -268,7 +268,7 @@ export function RegistrationSection({ locale, dict }: { locale: Locale; dict: Di
                   {selected && (
                     <motion.span
                       layoutId="register-tab"
-                      className="absolute inset-0 -z-10 rounded-full bg-gold-gradient"
+                      className="absolute inset-0 -z-10 rounded-full bg-gold-gradient ring-1 ring-inset ring-marafid-mint"
                       transition={{ type: 'spring', stiffness: 380, damping: 32 }}
                     />
                   )}
@@ -320,7 +320,7 @@ export function RegistrationSection({ locale, dict }: { locale: Locale; dict: Di
             </aside>
 
             {/* Form */}
-            <div className="on-light bg-[#F5FBF8] text-navy-900">
+            <div className="on-light bg-[#FFFFFF] text-navy-900">
               <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-navy-900/10 px-6 py-5 sm:px-8">
                 <div>
                   <h3 className="font-display text-[1.3rem] font-bold text-navy-900">

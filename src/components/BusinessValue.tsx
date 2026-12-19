@@ -47,7 +47,7 @@ export function BusinessValue({ locale, dict }: { locale: Locale; dict: Dictiona
                 <div className="relative grid pb-6 ps-14 lg:grid-cols-2 lg:gap-16 lg:pb-8 lg:ps-0">
                   <span
                     aria-hidden="true"
-                    className="absolute start-5 top-7 z-10 flex h-10 w-10 -translate-x-1/2 items-center justify-center rounded-full border border-gold-600/50 bg-[#E9F5EF] text-gold-700 shadow-[0_0_0_7px_#E9F5EF] lg:start-1/2"
+                    className="absolute start-5 top-7 z-10 flex h-10 w-10 -translate-x-1/2 items-center justify-center rounded-full border border-gold-600/50 bg-[#FBF0EB] text-gold-700 shadow-[0_0_0_7px_#FBF0EB] lg:start-1/2"
                   >
                     <StarMark className="h-4 w-4" filled />
                   </span>

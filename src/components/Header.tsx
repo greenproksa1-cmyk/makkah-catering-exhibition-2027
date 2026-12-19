@@ -126,7 +126,7 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           menuOpen
             ? 'on-dark border-b border-white/10 bg-navy-950 text-white'
             : light
-              ? 'border-b border-gold-500/20 bg-[#F5FBF8]/94 text-navy-900 shadow-header backdrop-blur-xl'
+              ? 'border-b border-gold-500/20 bg-[#FFFFFF]/94 text-navy-900 shadow-header backdrop-blur-xl'
               : 'on-dark border-b border-transparent bg-transparent text-white',
         )}
         style={{ height: 'var(--header-h)' }}

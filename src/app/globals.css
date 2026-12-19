@@ -2,7 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Marafid: teal and mint lead; rust and maroon are supporting accents.
+/* Marafid: maroon and brick anchor dark sections; white and peach carry light sections.
    Legacy utility names below let existing components use the new palette
    without changing routes, forms, or behavior. */
 
@@ -21,19 +21,19 @@
     --font-arabic: 'Brando Arabic', 'Noto Sans Arabic Variable', Tahoma, Arial, system-ui;
     --font-sans: var(--font-latin);
     --font-display: var(--font-sans);
-    --focus-ring: #017C64;
-    --cta-fill: #017C64;
-    --cta-hover: #115C4F;
+    --focus-ring: #98351F;
+    --cta-fill: #98351F;
+    --cta-hover: #631429;
     --cta-text: #FFFFFF;
 
-    --navy-950: #082C25;
-    --navy-900: #09352D;
-    --navy-800: #10453D;
-    --navy-700: #14574A;
-    --navy-600: #276D5D;
-    --navy-500: #438574;
-    --navy-400: #62AF9C;
-    --navy-300: #8FD1C0;
+    --navy-950: #631429;
+    --navy-900: #631429;
+    --navy-800: #742233;
+    --navy-700: #98351F;
+    --navy-600: #A04339;
+    --navy-500: #B85C48;
+    --navy-400: #D99078;
+    --navy-300: #EEB49D;
 
     --gold-700: #98351F;
     --gold-600: #AA4E30;
@@ -43,19 +43,16 @@
     --gold-200: #F1C7D1;
     --gold-100: #F5DCE4;
 
-    --green-brand: #017C64;
-    --green-brand-dark: #115C4F;
+    --surface: #FFFFFF;
+    --surface-alt: #FBF0EB;
+    --surface-deep: #F7E3DA;
 
-    --surface: #F5FBF8;
-    --surface-alt: #E9F5EF;
-    --surface-deep: #DBEFE7;
+    --ink: #631429;
+    --ink-body: #4F363A;
+    --ink-soft: #674E51;
 
-    --ink: #0F312A;
-    --ink-body: #365B51;
-    --ink-soft: #506B63;
-
-    --hairline: rgba(15, 49, 42, 0.14);
-    --hairline-strong: rgba(15, 49, 42, 0.26);
+    --hairline: rgba(99, 20, 41, 0.14);
+    --hairline-strong: rgba(99, 20, 41, 0.26);
     --hairline-gold: rgba(170, 78, 48, 0.38);
 
     --text-strong: var(--ink);
@@ -71,7 +68,7 @@
 
     --gold-gradient: linear-gradient(125deg, #F7D3C2, #EEB49D 52%, #E5A0B4);
     --gold-line: linear-gradient(90deg, transparent, rgba(209, 105, 58, 0.85), transparent);
-    --pine-gradient: linear-gradient(150deg, #14574A, #082C25);
+    --pine-gradient: linear-gradient(150deg, #98351F, #631429);
   }
 
   html[lang='ar'] {
@@ -149,12 +146,12 @@
     height: 11px;
   }
   ::-webkit-scrollbar-track {
-    background: #E9F5EF;
+    background: #FBF0EB;
   }
   ::-webkit-scrollbar-thumb {
-    background: #8FD1C0;
+    background: #EEB49D;
     border-radius: 99px;
-    border: 3px solid #E9F5EF;
+    border: 3px solid #FBF0EB;
   }
   ::-webkit-scrollbar-thumb:hover {
     background: var(--gold-500);
@@ -185,32 +182,32 @@
   /* ---- Context roles ---------------------------------------------------- */
   .on-dark {
     color: #ffffff;
-    --focus-ring: #8FD1C0;
-    --cta-fill: #8FD1C0;
-    --cta-hover: #BBE4D9;
-    --cta-text: #082C25;
+    --focus-ring: #EEB49D;
+    --cta-fill: #EEB49D;
+    --cta-hover: #F1C7B7;
+    --cta-text: #631429;
     --text-strong: #ffffff;
-    --text-body: #D8F0E9;
-    --text-soft: #B1DACE;
+    --text-body: #F8E3DB;
+    --text-soft: #F1C7B7;
     --text-accent: #EEB49D;
     --icon-stroke: #F1C7D1;
-    --hairline: rgba(143, 209, 192, 0.16);
-    --hairline-strong: rgba(143, 209, 192, 0.3);
+    --hairline: rgba(238, 180, 157, 0.16);
+    --hairline-strong: rgba(238, 180, 157, 0.3);
   }
 
   .on-light {
     color: var(--ink);
-    --focus-ring: #017C64;
-    --cta-fill: #017C64;
-    --cta-hover: #115C4F;
+    --focus-ring: #98351F;
+    --cta-fill: #98351F;
+    --cta-hover: #631429;
     --cta-text: #FFFFFF;
     --text-strong: var(--ink);
     --text-body: var(--ink-body);
     --text-soft: var(--ink-soft);
     --text-accent: #98351F;
     --icon-stroke: var(--ink);
-    --hairline: rgba(15, 49, 42, 0.14);
-    --hairline-strong: rgba(15, 49, 42, 0.26);
+    --hairline: rgba(99, 20, 41, 0.14);
+    --hairline-strong: rgba(99, 20, 41, 0.26);
   }
 
   .text-muted {
@@ -260,24 +257,24 @@
   }
 
   .btn-primary {
-    background-color: #017C64;
+    background-color: #98351F;
     color: #fff;
-    box-shadow: 0 16px 38px -22px rgba(8, 44, 37, 0.75);
+    box-shadow: 0 16px 38px -22px rgba(99, 20, 41, 0.75);
   }
   .btn-primary:hover {
-    background-color: #115C4F;
+    background-color: #631429;
     transform: translateY(-1px);
   }
 
   .btn-accent {
     background-color: var(--cta-fill);
     color: var(--cta-text);
-    box-shadow: 0 18px 42px -24px rgba(31, 153, 125, 0.9);
+    box-shadow: 0 18px 42px -24px rgba(152, 53, 31, 0.9);
   }
   .btn-accent:hover {
     background-color: var(--cta-hover);
     transform: translateY(-2px);
-    box-shadow: 0 24px 54px -24px rgba(31, 153, 125, 0.9);
+    box-shadow: 0 24px 54px -24px rgba(152, 53, 31, 0.9);
   }
 
   .btn-outline {
@@ -291,14 +288,14 @@
   }
 
   .btn-ghost-dark {
-    border: 1px solid rgba(143, 209, 192, 0.38);
+    border: 1px solid rgba(238, 180, 157, 0.38);
     background-color: rgba(255, 255, 255, 0.02);
-    color: #F5FBF8;
+    color: #FFFFFF;
     backdrop-filter: blur(6px);
   }
   .btn-ghost-dark:hover {
     border-color: var(--gold-400);
-    background-color: rgba(143, 209, 192, 0.1);
+    background-color: rgba(238, 180, 157, 0.1);
     transform: translateY(-1px);
   }
 
@@ -363,22 +360,22 @@
   }
 
   .card-dark {
-    border: 1px solid rgba(143, 209, 192, 0.14);
+    border: 1px solid rgba(238, 180, 157, 0.14);
     border-radius: 1.25rem;
     background-color: rgba(255, 255, 255, 0.035);
     backdrop-filter: blur(10px);
   }
 
   .panel-ivory {
-    background: linear-gradient(160deg, #FFFFFF 0%, #E9F5EF 100%);
+    background: linear-gradient(160deg, #FFFFFF 0%, #FBF0EB 100%);
     border: 1px solid var(--hairline-gold);
   }
 
   .panel-pine {
     background:
       radial-gradient(120% 90% at 100% 0%, rgba(209, 105, 58, 0.12), transparent 55%),
-      linear-gradient(155deg, #0C4B3E 0%, #082C25 100%);
-    border: 1px solid rgba(143, 209, 192, 0.16);
+      linear-gradient(155deg, #98351F 0%, #631429 100%);
+    border: 1px solid rgba(238, 180, 157, 0.16);
   }
 
   /* ---- Decorative motifs ------------------------------------------------ */
@@ -430,10 +427,10 @@
   }
 
   .hero-brand-rule {
-    background: linear-gradient(90deg, #017C64 0 54%, #D1693A 54% 79%, #B23D5B 79% 100%);
+    background: linear-gradient(90deg, #98351F 0 54%, #D1693A 54% 80%, #EEB49D 80% 100%);
   }
   html[dir='rtl'] .hero-brand-rule {
-    background: linear-gradient(270deg, #017C64 0 54%, #D1693A 54% 79%, #B23D5B 79% 100%);
+    background: linear-gradient(270deg, #98351F 0 54%, #D1693A 54% 80%, #EEB49D 80% 100%);
   }
 
   .pattern-dots {

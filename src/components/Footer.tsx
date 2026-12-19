@@ -178,7 +178,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
                   href={whatsappUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="btn bg-[var(--green-brand)] px-5 py-2.5 text-label-xs text-white hover:bg-[var(--green-brand-dark)]"
+                  className="btn bg-marafid-brick px-5 py-2.5 text-label-xs text-white hover:bg-marafid-magenta"
                 >
                   <IconWhatsApp className="h-4 w-4" />
                   {org.whatsappLabel}

@@ -89,14 +89,14 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
       </motion.div>
 
       {/* Legibility and brand washes */}
-      <div aria-hidden="true" className="absolute inset-0 z-[1] bg-marafid-teal/45" />
+      <div aria-hidden="true" className="absolute inset-0 z-[1] bg-marafid-brick/45" />
       <div
         aria-hidden="true"
-        className="absolute inset-0 z-[1] bg-gradient-to-b from-navy-950/90 via-navy-950/28 to-navy-950"
+        className="absolute inset-0 z-[1] bg-gradient-to-b from-navy-950/72 via-navy-950/25 to-navy-950 lg:from-navy-950/90 lg:via-navy-950/28"
       />
       <div
         aria-hidden="true"
-        className="absolute inset-y-0 start-0 z-[1] w-full bg-gradient-to-r from-navy-950/92 via-navy-950/55 to-transparent lg:w-[62%] rtl:bg-gradient-to-l"
+        className="absolute inset-y-0 start-0 z-[1] w-full bg-gradient-to-r from-navy-950/66 via-navy-950/24 to-transparent lg:w-[62%] lg:from-navy-950/92 lg:via-navy-950/55 rtl:bg-gradient-to-l"
       />
       <div aria-hidden="true" className="hero-brand-pattern pattern-stars pointer-events-none absolute inset-y-0 end-0 z-[2] w-[56%] opacity-20 lg:w-[53%]" />
 
@@ -237,7 +237,7 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
       </motion.div>
 
       {/* ---- Sector ticker ------------------------------------------------- */}
-      <div className="relative z-10 border-t border-marafid-mint/20 bg-navy-950/80 py-3 backdrop-blur">
+      <div className="relative z-10 border-t border-marafid-peach/20 bg-navy-950/80 py-3 backdrop-blur">
         <div aria-hidden="true" className="hero-brand-rule absolute inset-x-0 top-0 h-[3px]" />
         <Marquee
           items={marqueeItems}

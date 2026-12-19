@@ -41,7 +41,7 @@ export function WhyExhibit({ locale, dict }: { locale: Locale; dict: Dictionary 
               </div>
             </div>
 
-            <figure className="absolute -bottom-8 -end-5 w-44 overflow-hidden rounded-2xl border-4 border-[#F5FBF8] shadow-card-lg sm:w-52">
+            <figure className="absolute -bottom-8 -end-5 w-44 overflow-hidden rounded-2xl border-4 border-[#FFFFFF] shadow-card-lg sm:w-52">
               <div className="relative aspect-[4/3] w-full bg-surface-alt">
                 <Image
                   src="/images/design/catering-buffet.jpg"
@@ -54,7 +54,7 @@ export function WhyExhibit({ locale, dict }: { locale: Locale; dict: Dictionary 
               </div>
             </figure>
 
-            <div className="absolute -end-4 top-6 hidden rounded-full border border-gold-600/40 bg-[#F5FBF8] px-4 py-2 sm:block">
+            <div className="absolute -end-4 top-6 hidden rounded-full border border-gold-600/40 bg-[#FFFFFF] px-4 py-2 sm:block">
               <p className="text-label-2xs font-bold uppercase tracking-[0.14em] text-gold-700">
                 {isAr ? 'مكة · ٢٠٢٧' : 'MAKKAH · 2027'}
               </p>
