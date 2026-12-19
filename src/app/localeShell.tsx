@@ -1,44 +1,10 @@
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
-import { Amiri, Cormorant_Garamond, Inter, Tajawal } from 'next/font/google';
 import type { Locale } from '@/lib/i18n';
 import { localeHtmlLang } from '@/lib/i18n';
 import { getDictionary } from '@/lib/dictionary';
 import { getEventFacts, siteUrl } from '@/lib/site';
 import './globals.css';
-
-const inter = Inter({
-  subsets: ['latin'],
-  variable: '--font-inter',
-  display: 'swap',
-  weight: ['400', '500', '600', '700'],
-  preload: true,
-});
-
-const tajawal = Tajawal({
-  subsets: ['arabic'],
-  variable: '--font-tajawal',
-  display: 'swap',
-  weight: ['300', '400', '500', '700', '800'],
-  preload: true,
-});
-
-const amiri = Amiri({
-  subsets: ['arabic'],
-  variable: '--font-amiri',
-  display: 'swap',
-  weight: ['400', '700'],
-  preload: true,
-});
-
-const cormorant = Cormorant_Garamond({
-  subsets: ['latin'],
-  variable: '--font-cormorant',
-  display: 'swap',
-  weight: ['400', '500', '600', '700'],
-  style: ['normal', 'italic'],
-  preload: false,
-});
 
 /** Builds the per-locale metadata block. */
 export function localeMetadata(locale: Locale): Metadata {
@@ -191,7 +157,6 @@ export function DocumentShell({ locale, children }: { locale: Locale; children: 
     <html
       lang={localeHtmlLang[locale]}
       dir={locale === 'ar' ? 'rtl' : 'ltr'}
-      className={`${inter.variable} ${tajawal.variable} ${amiri.variable} ${cormorant.variable}`}
     >
       <body className="min-h-dvh">
         <a

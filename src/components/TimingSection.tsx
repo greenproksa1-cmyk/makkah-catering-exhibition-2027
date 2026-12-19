@@ -70,7 +70,7 @@ export function TimingSection({ locale, dict }: { locale: Locale; dict: Dictiona
             <RevealItem as="li" key={phase.number}>
               <div className="relative">
                 <div className="flex items-center gap-4 lg:block">
-                  <span className="relative z-10 flex h-14 w-14 shrink-0 items-center justify-center rounded-full border border-gold-600/40 bg-[#FBF7EE] font-display text-[1.2rem] font-bold text-gold-700 shadow-[0_0_0_8px_#F4EDDD]">
+                  <span className="relative z-10 flex h-14 w-14 shrink-0 items-center justify-center rounded-full border border-gold-600/40 bg-[#F5FBF8] font-display text-[1.2rem] font-bold text-gold-700 shadow-[0_0_0_8px_#E9F5EF]">
                     {phase.number}
                   </span>
                   <p className="text-label-2xs font-bold uppercase tracking-[0.18em] text-gold-700 lg:mt-6">
@@ -111,7 +111,7 @@ export function TimingSection({ locale, dict }: { locale: Locale; dict: Dictiona
         </RevealGroup>
 
         {/* Bridge chips */}
-        <RevealGroup className="relative rounded-[1.75rem] border border-gold-600/25 bg-[#FBF7EE] p-7 sm:p-9" stagger={0.05}>
+        <RevealGroup className="relative rounded-[1.75rem] border border-gold-600/25 bg-[#F5FBF8] p-7 sm:p-9" stagger={0.05}>
           <RevealItem>
             <div className="flex items-center justify-between gap-4">
               <p className="text-label-2xs font-bold uppercase tracking-[0.18em] text-gold-700">

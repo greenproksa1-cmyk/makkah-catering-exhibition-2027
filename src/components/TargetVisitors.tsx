@@ -81,7 +81,7 @@ export function TargetVisitors({ locale, dict }: { locale: Locale; dict: Diction
 
             return (
               <RevealItem as="li" key={group.id}>
-                <article className="group flex h-full flex-col rounded-[1.6rem] border border-navy-900/12 bg-[#FFFDF7] p-5 transition-all duration-500 hover:-translate-y-1 hover:border-gold-600/45 hover:shadow-card sm:p-6">
+                <article className="group flex h-full flex-col rounded-[1.6rem] border border-navy-900/12 bg-[#FFFFFF] p-5 transition-all duration-500 hover:-translate-y-1 hover:border-gold-600/45 hover:shadow-card sm:p-6">
                   <div className="flex items-start justify-between gap-4">
                     <span className="flex h-11 w-11 items-center justify-center rounded-full border border-gold-600/30 bg-gold-500/10 text-gold-700 transition-colors duration-500 group-hover:border-gold-500/60 group-hover:bg-gold-500/20">
                       <Icon width={20} height={20} />

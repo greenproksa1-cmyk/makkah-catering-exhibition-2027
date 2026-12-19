@@ -82,30 +82,23 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           alt=""
           fill
           priority
-          sizes="100vw"
+          sizes="(max-width: 639px) 1080px, 100vw"
           quality={88}
-          className="object-cover object-[center_45%]"
+          className="object-cover object-[37%_center] sm:object-[center_45%]"
         />
       </motion.div>
 
       {/* Legibility and brand washes */}
-      <div aria-hidden="true" className="absolute inset-0 z-[1] bg-navy-950/55" />
+      <div aria-hidden="true" className="absolute inset-0 z-[1] bg-marafid-teal/45" />
       <div
         aria-hidden="true"
-        className="absolute inset-0 z-[1] bg-gradient-to-b from-navy-950/85 via-navy-950/25 to-navy-950"
+        className="absolute inset-0 z-[1] bg-gradient-to-b from-navy-950/90 via-navy-950/28 to-navy-950"
       />
       <div
         aria-hidden="true"
         className="absolute inset-y-0 start-0 z-[1] w-full bg-gradient-to-r from-navy-950/92 via-navy-950/55 to-transparent lg:w-[62%] rtl:bg-gradient-to-l"
       />
-      <div
-        aria-hidden="true"
-        className="absolute -end-24 top-24 z-[2] hidden h-[34rem] w-[24rem] rounded-[50%_50%_1rem_1rem] border border-gold-400/20 lg:block"
-      />
-      <StarMark
-        className="star-watermark -end-10 top-16 z-[2] hidden h-64 w-64 text-gold-400/20 lg:block"
-        filled
-      />
+      <div aria-hidden="true" className="hero-brand-pattern pattern-stars pointer-events-none absolute inset-y-0 end-0 z-[2] w-[56%] opacity-20 lg:w-[53%]" />
 
       <motion.div
         className="shell relative z-10 flex w-full flex-1 flex-col justify-end pb-8 pt-[calc(var(--header-h)+3.5rem)] sm:pb-10 sm:pt-[calc(var(--header-h)+5rem)]"
@@ -128,19 +121,19 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
             <motion.h1
               {...rise(0.1)}
               id="hero-title"
-              className="mt-6 font-display text-[clamp(2.7rem,6.3vw,5.7rem)] font-bold leading-[1.03] tracking-[-0.01em] text-white"
+              className="mt-5 font-display text-[clamp(2.5rem,6vw,5.4rem)] font-bold leading-[1.03] tracking-[-0.01em] text-white sm:mt-6"
             >
               <span className="block">{first}</span>
               {second && (
-                <span className="text-gold-gradient mt-1 block pb-1">{second}</span>
+                <span className="text-gold-gradient mt-1 block pb-[0.19em]">{second}</span>
               )}
             </motion.h1>
 
-            <motion.div {...rise(0.18)} className="mt-5">
+            <motion.div {...rise(0.18)} className="mt-2 sm:mt-4">
               <p
                 lang={isAr ? 'en' : 'ar'}
                 dir={isAr ? 'ltr' : 'rtl'}
-                className="font-inter text-[0.68rem] font-semibold uppercase tracking-[0.22em] text-white/60 sm:text-label-xs"
+                className="text-end font-inter text-[0.68rem] font-semibold uppercase tracking-[0.18em] text-white/80 sm:text-label-xs"
               >
                 {subtitle}
               </p>
@@ -244,7 +237,8 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
       </motion.div>
 
       {/* ---- Sector ticker ------------------------------------------------- */}
-      <div className="relative z-10 border-t border-gold-500/25 bg-navy-950/80 py-3 backdrop-blur">
+      <div className="relative z-10 border-t border-marafid-mint/20 bg-navy-950/80 py-3 backdrop-blur">
+        <div aria-hidden="true" className="hero-brand-rule absolute inset-x-0 top-0 h-[3px]" />
         <Marquee
           items={marqueeItems}
           className="text-label-2xs font-semibold uppercase tracking-[0.14em] text-gold-200/80"

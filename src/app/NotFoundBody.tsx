@@ -45,7 +45,7 @@ export function NotFoundBody({
       <div className="relative">
         <span
           aria-hidden="true"
-          className="numeral block stat-xl text-gradient-orange sm:text-stat-xl"
+          className="numeral block text-stat-xl text-gold-gradient"
         >
           404
         </span>
@@ -59,7 +59,7 @@ export function NotFoundBody({
           <Link href={`/${locale}`} className="btn-primary px-8">
             {t.home}
           </Link>
-          <Link href={`/${locale}#register`} className="btn-ghost-light px-8">
+          <Link href={`/${locale}#register`} className="btn-ghost-dark px-8">
             {t.ctaLabel}
           </Link>
         </div>

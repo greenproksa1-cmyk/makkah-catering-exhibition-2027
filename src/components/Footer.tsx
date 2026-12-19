@@ -58,8 +58,8 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const whatsappUrl = `https://wa.me/${org.phoneRaw.replace(/[^\d]/g, '')}`;
 
   return (
-    <footer className="on-dark relative overflow-hidden bg-navy-950 pb-24 text-body md:pb-0">
-      <div aria-hidden="true" className="pattern-stars absolute inset-0 opacity-15" />
+    <footer className="on-dark relative overflow-hidden bg-marafid-maroon pb-24 text-body md:pb-0">
+      <div aria-hidden="true" className="pattern-stars absolute inset-0 opacity-10" />
       <div aria-hidden="true" className="absolute inset-x-0 top-0 h-px bg-gold-gradient opacity-50" />
       <StarMark
         aria-hidden="true"
@@ -149,13 +149,14 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           <RevealGroup stagger={0.08}>
             <RevealItem>
               <div className="flex items-start gap-5">
-                <div className="flex h-16 w-40 shrink-0 items-center justify-center rounded-2xl bg-white p-3">
+                <div className="flex h-16 w-40 shrink-0 items-center justify-center rounded-2xl bg-white p-1.5">
                   <Image
                     src="/images/green-projects.png"
                     alt={isAr ? org.nameAr : org.nameEn}
-                    width={1200}
-                    height={325}
-                    className="h-auto w-full object-contain"
+                    width={1953}
+                    height={1396}
+                    sizes="148px"
+                    className="h-full w-full object-contain"
                   />
                 </div>
                 <div className="min-w-0">
@@ -229,12 +230,11 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
         <div className="grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-4">
           <div>
             <Image
-              src="/brand/logo-full-light.png"
-              alt={isAr ? dict.event.wordmarkAr : dict.event.wordmarkEn}
-              width={4642}
-              height={2908}
-              sizes="220px"
-              className="h-auto w-[190px]"
+              src="/brand/logo-full-light.svg"
+              alt={isAr ? 'منتدى مكة للإعاشة والتموين الغذائي | مرافـد' : 'Makkah Catering & Food Supply Forum | مرافـد'}
+              width={654}
+              height={159}
+              className="h-auto w-[15rem] max-w-full"
             />
             <p dir="ltr" className="mt-5 border-t border-white/10 pt-4 text-start font-sans text-body-sm not-italic leading-relaxed tracking-wide text-gold-200/80">
               {dict.event.tagline}
@@ -300,7 +300,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
             </p>
             <Link
               href={`/${locale}/credits`}
-              className="text-[0.7rem] text-navy-500 transition-colors hover:text-navy-200"
+              className="text-[0.7rem] text-navy-200 transition-colors hover:text-white"
             >
               {isAr ? 'حقوق الصور' : 'Image credits'}
             </Link>

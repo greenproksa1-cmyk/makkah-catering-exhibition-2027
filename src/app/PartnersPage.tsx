@@ -77,10 +77,10 @@ export function PartnersPage({ locale, dict }: { locale: Locale; dict: Dictionar
           <div className="shell relative z-10">
             <motion.div {...rise(0)} className="mb-7">
               <Image
-                src="/brand/logo-mark-light.png"
+                src="/brand/logo-mark-light.svg"
                 alt=""
-                width={1753}
-                height={1965}
+                width={176}
+                height={118}
                 priority
                 className="h-20 w-auto"
               />
@@ -106,7 +106,7 @@ export function PartnersPage({ locale, dict }: { locale: Locale; dict: Dictionar
                   key={partner.id}
                   {...rise(0.04 * i)}
                   className={cn(
-                    'group relative flex h-full flex-col overflow-hidden rounded-[1.5rem] border border-navy-900/12 bg-[#FFFDF7] p-5 shadow-card transition-all duration-500',
+                    'group relative flex h-full flex-col overflow-hidden rounded-[1.5rem] border border-navy-900/12 bg-[#FFFFFF] p-5 shadow-card transition-all duration-500',
                     'hover:-translate-y-1 hover:border-gold-600/50 hover:shadow-card-lg',
                   )}
                 >
@@ -154,7 +154,7 @@ export function PartnersPage({ locale, dict }: { locale: Locale; dict: Dictionar
             {/* Acknowledgement */}
             <motion.div
               {...rise(0.3)}
-              className="relative mt-14 flex flex-col gap-6 overflow-hidden rounded-[1.5rem] border border-gold-600/25 bg-[#FFFDF7] p-7 shadow-card sm:flex-row sm:items-center sm:gap-8 sm:p-8"
+              className="relative mt-14 flex flex-col gap-6 overflow-hidden rounded-[1.5rem] border border-gold-600/25 bg-[#FFFFFF] p-7 shadow-card sm:flex-row sm:items-center sm:gap-8 sm:p-8"
             >
               <span aria-hidden="true" className="accent-bar inset-x-0 top-0" />
               <div className="min-w-0 flex-1">

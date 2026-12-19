@@ -78,9 +78,9 @@ export function IconMark({
         size === 'sm' && 'h-9 w-9',
         size === 'md' && 'h-11 w-11',
         size === 'lg' && 'h-14 w-14',
-        tone === 'dark' && 'border-white/20 bg-[#16294a] [--icon-stroke:#FFFFFF]',
+        tone === 'dark' && 'border-white/20 bg-[#10453D] [--icon-stroke:#FFFFFF]',
         tone === 'solid' && 'border-navy-900 bg-navy-900 [--icon-stroke:#FFFFFF]',
-        tone === 'light' && 'border-[var(--hairline)] bg-[var(--surface-alt)] [--icon-stroke:#1B4F8A]',
+        tone === 'light' && 'border-[var(--hairline)] bg-[var(--surface-alt)] [--icon-stroke:#14574A]',
         className,
       )}
     >

@@ -64,7 +64,7 @@ export function PartnersSection({ locale, dict }: { locale: Locale; dict: Dictio
 
           return (
             <RevealItem as="li" key={partner.id}>
-              <article className="group relative flex h-full flex-col overflow-hidden rounded-[1.5rem] border border-navy-900/12 bg-[#FFFDF7] p-5 transition-all duration-500 hover:-translate-y-1 hover:border-gold-600/50 hover:shadow-card sm:p-6">
+              <article className="group relative flex h-full flex-col overflow-hidden rounded-[1.5rem] border border-navy-900/12 bg-[#FFFFFF] p-5 transition-all duration-500 hover:-translate-y-1 hover:border-gold-600/50 hover:shadow-card sm:p-6">
                 <StarMark
                   aria-hidden="true"
                   className="pointer-events-none absolute -end-6 -top-6 h-24 w-24 text-gold-600/[0.07] transition-colors duration-500 group-hover:text-gold-600/20"

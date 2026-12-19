@@ -45,7 +45,7 @@ export function MarketFigures({ locale, dict }: { locale: Locale; dict: Dictiona
             <RevealItem
               as="li"
               key={stat.label}
-              className="group relative flex h-full flex-col overflow-hidden rounded-[1.4rem] border border-navy-900/12 bg-[#FFFDF7] p-6 transition-colors duration-500 hover:border-gold-600/45"
+              className="group relative flex h-full flex-col overflow-hidden rounded-[1.4rem] border border-navy-900/12 bg-[#FFFFFF] p-6 transition-colors duration-500 hover:border-gold-600/45"
             >
               <span
                 aria-hidden="true"

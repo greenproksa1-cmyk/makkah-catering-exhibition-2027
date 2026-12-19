@@ -172,7 +172,7 @@ export function SponsorshipPage({ locale, dict }: { locale: Locale; dict: Dictio
                         'group relative flex h-full flex-col overflow-hidden rounded-[1.7rem] border p-6 transition-all duration-500 sm:p-7',
                         featured
                           ? 'border-gold-500/60 bg-navy-950 text-white shadow-card-lg'
-                          : 'border-navy-900/12 bg-[#FFFDF7] text-navy-900 hover:-translate-y-1 hover:border-gold-600/50 hover:shadow-card',
+                          : 'border-navy-900/12 bg-[#FFFFFF] text-navy-900 hover:-translate-y-1 hover:border-gold-600/50 hover:shadow-card',
                       )}
                     >
                       {featured ? (
@@ -311,7 +311,7 @@ export function SponsorshipPage({ locale, dict }: { locale: Locale; dict: Dictio
               <p className="mt-4 text-body-sm leading-relaxed text-muted">{t.tableHint}</p>
             </div>
 
-            <div className="mt-10 overflow-x-auto rounded-[1.4rem] border border-navy-900/12 bg-[#FFFDF7] shadow-card">
+            <div className="mt-10 overflow-x-auto rounded-[1.4rem] border border-navy-900/12 bg-[#FFFFFF] shadow-card">
               <table className="w-full min-w-[46rem] border-collapse text-start">
                 <caption className="sr-only">{t.tableTitle}</caption>
                 <thead>
@@ -338,7 +338,7 @@ export function SponsorshipPage({ locale, dict }: { locale: Locale; dict: Dictio
                     <tr key={row.labelEn} className="border-t border-navy-900/10">
                       <th
                         scope="row"
-                        className="sticky start-0 z-10 bg-[#FFFDF7] px-5 py-3.5 text-start text-body-xs font-semibold text-navy-900"
+                        className="sticky start-0 z-10 bg-[#FFFFFF] px-5 py-3.5 text-start text-body-xs font-semibold text-navy-900"
                       >
                         {isAr ? row.labelAr : row.labelEn}
                       </th>

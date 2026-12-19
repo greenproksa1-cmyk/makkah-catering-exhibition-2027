@@ -45,7 +45,7 @@ export function Objectives({ locale, dict }: { locale: Locale; dict: Dictionary 
                 className={
                   featured
                     ? 'panel-pine group relative flex h-full min-h-[16rem] flex-col justify-between overflow-hidden rounded-[1.6rem] p-6 text-white sm:p-8'
-                    : 'group relative flex h-full min-h-[15rem] flex-col rounded-[1.6rem] border border-navy-900/12 bg-[#FFFDF7] p-6 transition-all duration-500 hover:-translate-y-1 hover:border-gold-600/50 hover:bg-navy-950 hover:text-white hover:shadow-card-lg'
+                    : 'group relative flex h-full min-h-[15rem] flex-col rounded-[1.6rem] border border-navy-900/12 bg-[#FFFFFF] p-6 transition-all duration-500 hover:-translate-y-1 hover:border-gold-600/50 hover:bg-navy-950 hover:text-white hover:shadow-card-lg'
                 }
               >
                 <StarMark

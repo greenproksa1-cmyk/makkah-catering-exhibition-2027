@@ -1,6 +1,6 @@
 import { cn } from '@/lib/cn';
 
-/** Eight-point Makkah star — the recurring mark of the identity. */
+/** Marafid conveyor-bar motif. Export name kept for existing callers. */
 export function StarMark({
   className,
   filled = false,
@@ -19,13 +19,12 @@ export function StarMark({
       strokeWidth={filled ? 0 : 1.2}
       strokeLinejoin="round"
     >
-      <path d="M12 1.8 15.1 8.9 22.2 12l-7.1 3.1L12 22.2 8.9 15.1 1.8 12l7.1-3.1Z" />
-      {!filled && <path d="M12 6.6 13.9 10.1 17.4 12l-3.5 1.9L12 17.4 10.1 13.9 6.6 12l3.5-1.9Z" opacity=".55" />}
+      <path d="M2 7h2.6v13H2zm4.1-1.4h2.4v13H6.1zm4-2.2h2.2v13h-2.2zm3.9 2.2H16v13h-2zm3.8 1.4h1.8v13h-1.8zm3.5 0h1.5v13h-1.5z" />
     </svg>
   );
 }
 
-/** A hairline with a star at its centre. */
+/** A hairline with the brand motif at its centre. */
 export function GoldRule({ className }: { className?: string }) {
   return (
     <div className={cn('flex items-center gap-3', className)} aria-hidden="true">

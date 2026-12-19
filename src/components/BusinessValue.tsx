@@ -47,7 +47,7 @@ export function BusinessValue({ locale, dict }: { locale: Locale; dict: Dictiona
                 <div className="relative grid pb-6 ps-14 lg:grid-cols-2 lg:gap-16 lg:pb-8 lg:ps-0">
                   <span
                     aria-hidden="true"
-                    className="absolute start-5 top-7 z-10 flex h-10 w-10 -translate-x-1/2 items-center justify-center rounded-full border border-gold-600/50 bg-[#F4EDDD] text-gold-700 shadow-[0_0_0_7px_#F4EDDD] lg:start-1/2"
+                    className="absolute start-5 top-7 z-10 flex h-10 w-10 -translate-x-1/2 items-center justify-center rounded-full border border-gold-600/50 bg-[#E9F5EF] text-gold-700 shadow-[0_0_0_7px_#E9F5EF] lg:start-1/2"
                   >
                     <StarMark className="h-4 w-4" filled />
                   </span>
@@ -59,7 +59,7 @@ export function BusinessValue({ locale, dict }: { locale: Locale; dict: Dictiona
                         : 'lg:col-start-2 lg:row-start-1 lg:ps-10'
                     }
                   >
-                    <article className="group rounded-[1.4rem] border border-navy-900/12 bg-[#FFFDF7] p-5 transition-all duration-500 hover:-translate-y-1 hover:border-gold-600/45 hover:shadow-card sm:p-6">
+                    <article className="group rounded-[1.4rem] border border-navy-900/12 bg-[#FFFFFF] p-5 transition-all duration-500 hover:-translate-y-1 hover:border-gold-600/45 hover:shadow-card sm:p-6">
                       <div className={left ? 'flex items-center justify-between gap-4 lg:flex-row-reverse' : 'flex items-center justify-between gap-4'}>
                         <span className="flex h-10 w-10 items-center justify-center rounded-full border border-gold-600/30 bg-gold-500/10 text-gold-700">
                           <Icon width={18} height={18} />

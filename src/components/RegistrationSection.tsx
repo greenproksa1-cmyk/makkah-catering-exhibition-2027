@@ -74,7 +74,7 @@ function inputClass(hasError: boolean) {
  */
 const SELECT_CHEVRON = {
   backgroundImage:
-    "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23122A22' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E\")",
+    "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230F312A' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E\")",
   backgroundRepeat: 'no-repeat',
 } as const;
 
@@ -320,7 +320,7 @@ export function RegistrationSection({ locale, dict }: { locale: Locale; dict: Di
             </aside>
 
             {/* Form */}
-            <div className="on-light bg-[#FBF7EE] text-navy-900">
+            <div className="on-light bg-[#F5FBF8] text-navy-900">
               <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-navy-900/10 px-6 py-5 sm:px-8">
                 <div>
                   <h3 className="font-display text-[1.3rem] font-bold text-navy-900">

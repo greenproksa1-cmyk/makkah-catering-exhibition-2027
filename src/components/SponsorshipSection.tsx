@@ -65,7 +65,7 @@ export function SponsorshipSection({ locale, dict }: { locale: Locale; dict: Dic
                   'group relative flex h-full flex-col overflow-hidden rounded-[1.6rem] border p-6 transition-all duration-500 sm:p-7',
                   featured
                     ? 'border-gold-500/60 bg-navy-950 text-white shadow-card-lg'
-                    : 'border-navy-900/12 bg-[#FFFDF7] text-navy-900 hover:-translate-y-1 hover:border-gold-600/50 hover:shadow-card',
+                    : 'border-navy-900/12 bg-[#FFFFFF] text-navy-900 hover:-translate-y-1 hover:border-gold-600/50 hover:shadow-card',
                 )}
               >
                 {featured ? (

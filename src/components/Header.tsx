@@ -118,9 +118,6 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const solid = scrolled || !onLanding;
   const light = solid && !menuOpen;
 
-  const wordmarkMain = isAr ? 'منتدى مكة' : 'MAKKAH FORUM';
-  const wordmarkSub = isAr ? 'للإعاشة والتموين الغذائي ٢٠٢٧' : 'CATERING & FOOD SUPPLY 2027';
-
   return (
     <>
       <header
@@ -129,7 +126,7 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           menuOpen
             ? 'on-dark border-b border-white/10 bg-navy-950 text-white'
             : light
-              ? 'border-b border-gold-500/20 bg-[#FBF7EE]/94 text-navy-900 shadow-header backdrop-blur-xl'
+              ? 'border-b border-gold-500/20 bg-[#F5FBF8]/94 text-navy-900 shadow-header backdrop-blur-xl'
               : 'on-dark border-b border-transparent bg-transparent text-white',
         )}
         style={{ height: 'var(--header-h)' }}
@@ -138,37 +135,17 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           {/* Brand */}
           <Link
             href={`/${locale}#top`}
-            aria-label={isAr ? dict.event.wordmarkAr : dict.event.wordmarkEn}
+            aria-label={isAr ? 'منتدى مكة للإعاشة والتموين الغذائي | مرافـد' : 'Makkah Catering & Food Supply Forum | مرافـد'}
             className="group flex min-w-0 shrink items-center gap-3 rounded py-1"
           >
-            <span className="relative flex h-12 w-12 shrink-0 items-center justify-center">
-              <Image
-                src={light ? '/brand/logo-mark.png' : '/brand/logo-mark-light.png'}
-                alt=""
-                width={96}
-                height={108}
-                priority
-                className="h-11 w-auto drop-shadow-[0_1px_6px_rgba(0,0,0,0.18)]"
-              />
-            </span>
-            <span className="min-w-0">
-              <span
-                className={cn(
-                  'block truncate pb-0.5 font-display text-[1.18rem] font-bold leading-[1.35] sm:text-[1.35rem]',
-                  light ? 'text-navy-900' : 'text-white',
-                )}
-              >
-                {wordmarkMain}
-              </span>
-              <span
-                className={cn(
-                  'mt-1 block truncate font-sans text-[0.6rem] font-semibold uppercase leading-[1.7] tracking-[0.16em]',
-                  light ? 'text-gold-700' : 'text-gold-200/80',
-                )}
-              >
-                {wordmarkSub}
-              </span>
-            </span>
+            <Image
+              src={light ? '/brand/logo-full.svg' : '/brand/logo-full-light.svg'}
+              alt=""
+              width={654}
+              height={159}
+              priority
+              className="h-auto w-[12.25rem] max-w-full sm:w-[13.75rem]"
+            />
           </Link>
 
           {/* Desktop navigation */}
@@ -188,10 +165,10 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
                         light
                           ? isActive
                             ? 'text-navy-950'
-                            : 'text-navy-700/70 hover:text-navy-950'
+                            : 'text-navy-700 hover:text-navy-950'
                           : isActive
                             ? 'text-white'
-                            : 'text-white/65 hover:text-white',
+                            : 'text-white/85 hover:text-white',
                       )}
                     >
                       {link.label}
@@ -220,7 +197,7 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
               className="hidden sm:inline-flex"
             />
 
-            <div className="hidden items-center gap-2.5 sm:flex">
+            <div className="hidden items-center gap-2.5 md:flex">
               <a
                 href={visitorRegisterUrl(locale)}
                 className="btn btn-accent px-5 py-2.5 text-label-xs"
@@ -293,7 +270,7 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           animate={{ opacity: 1 }}
           className="on-dark fixed inset-0 z-[45] overflow-y-auto overscroll-contain bg-navy-950 px-6 pb-[calc(4rem+env(safe-area-inset-bottom))] pt-[calc(var(--header-h)+1.5rem)] xl:hidden"
         >
-          <div aria-hidden="true" className="pattern-stars absolute inset-0 opacity-30" />
+          <div aria-hidden="true" className="pattern-stars absolute inset-0 opacity-15" />
           <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-b from-transparent via-navy-950/30 to-navy-950" />
 
           <div className="relative">
@@ -313,7 +290,7 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
                       href={hrefFor(link)}
                       className="group flex items-center gap-4 py-4 text-white/85 transition hover:text-white"
                     >
-                      <span className="numeral w-6 shrink-0 text-label-xs text-gold-500">
+                      <span className="numeral w-6 shrink-0 text-label-xs text-gold-300">
                         {String(i + 1).padStart(2, '0')}
                       </span>
                       <span className="flex-1 font-display text-[1.4rem] font-bold">{link.label}</span>
