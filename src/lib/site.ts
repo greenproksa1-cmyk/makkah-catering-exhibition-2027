@@ -30,7 +30,7 @@ export function getEventFacts(locale: Locale, dict: Dictionary) {
       alternateName: 'قرين بروجكتس',
       email: 'contact@gren-pro.com',
       telephone: '+966590401777',
-      url: 'https://www.greeen-pro.com',
+      url: 'https://greeen-pro.com',
       address: {
         streetAddress: locale === 'ar'
           ? 'تقاطع طريق الملك فهد مع طريق التحلية'
