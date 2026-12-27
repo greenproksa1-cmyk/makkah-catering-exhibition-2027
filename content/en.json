@@ -956,6 +956,17 @@
         "logoScale": 55,
         "logoW": 1200,
         "logoH": 325
+      },
+      {
+        "id": "restaurant-cafe-owners",
+        "logo": "/images/partners/restaurant-cafe-owners.png",
+        "nameAr": "جمعية ملاك المطاعم والمقاهي",
+        "nameEn": "Restaurant & Cafe Owners Association",
+        "roleAr": "شريك قطاع المطاعم والمقاهي",
+        "roleEn": "Restaurant & cafe sector partner",
+        "logoScale": 50,
+        "logoW": 478,
+        "logoH": 295
       }
     ]
   },
@@ -1311,3 +1322,4 @@
     }
   }
 }
+
