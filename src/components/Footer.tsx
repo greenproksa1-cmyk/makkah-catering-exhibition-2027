@@ -107,6 +107,9 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
                 {isAr ? dict.event.dateLineAr : dict.event.dateLineEn}
               </p>
               <p className="mt-1 text-label-xs text-navy-300">{isAr ? dict.event.durationAr : dict.event.durationEn}</p>
+              <p className="mt-1 text-label-xs text-navy-300">
+                {dict.visitors.visitHours.label}: {dict.visitors.visitHours.value}
+              </p>
             </RevealItem>
             <RevealItem>
               <p className="text-label-2xs font-bold uppercase tracking-[0.16em] text-gold-300/80">

@@ -1,10 +1,11 @@
 import Image from 'next/image';
 import type { Locale } from '@/lib/i18n';
 import type { Dictionary } from '@/lib/types';
+import { cn } from '@/lib/cn';
 import { Section, SectionTitle } from './ui/Section';
-import { RevealGroup, RevealItem } from './ui/Motion';
+import { Reveal, RevealGroup, RevealItem } from './ui/Motion';
 import { StarMark } from './ui/Ornament';
-import { visitorIcons } from './ui/Icons';
+import { IconCalendar, IconClock, IconCompass, visitorIcons } from './ui/Icons';
 
 export function TargetVisitors({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const groups = dict.visitors.items;
@@ -30,7 +31,80 @@ export function TargetVisitors({ locale, dict }: { locale: Locale; dict: Diction
         titleClassName="max-w-[14ch]"
       />
 
-      <div className="mt-12 grid gap-6 lg:grid-cols-[minmax(0,0.72fr)_minmax(0,1.28fr)] lg:items-stretch">
+      {/* Visit hours — the first thing a visitor looks for */}
+      <Reveal className="mt-10">
+        <div className="rounded-[1.6rem] border border-navy-900/12 bg-[#FFFFFF] p-5 shadow-[0_18px_50px_-34px_rgba(99,20,41,0.55)] sm:p-6">
+          <div className="grid gap-5 sm:grid-cols-3 sm:gap-0">
+            {[
+              {
+                icon: IconClock,
+                label: dict.visitors.visitHours.label,
+                labelEn: dict.visitors.visitHours.labelEn,
+                value: dict.visitors.visitHours.value,
+                note: dict.visitors.visitHours.note,
+                emphasis: true,
+              },
+              {
+                icon: IconCalendar,
+                label: dict.visitors.visitHours.daysLabel,
+                labelEn: dict.visitors.visitHours.daysLabelEn,
+                value: isAr ? dict.event.dateLineAr : dict.event.dateLineEn,
+                note: isAr ? dict.event.durationAr : dict.event.durationEn,
+                emphasis: false,
+              },
+              {
+                icon: IconCompass,
+                label: dict.visitors.visitHours.venueLabel,
+                labelEn: dict.visitors.visitHours.venueLabelEn,
+                value: dict.location.venueTba,
+                note: isAr ? dict.location.cityAr : dict.location.cityEn,
+                emphasis: false,
+              },
+            ].map((fact, i) => {
+              const Icon = fact.icon;
+              return (
+                <div
+                  key={fact.label}
+                  className={cn(
+                    'flex items-start gap-3.5',
+                    i > 0 && 'sm:border-s sm:border-navy-900/10 sm:ps-6',
+                  )}
+                >
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-gold-600/30 bg-gold-500/10 text-gold-700">
+                    <Icon width={19} height={19} />
+                  </span>
+                  <div className="min-w-0">
+                    <p className="text-label-2xs font-bold uppercase tracking-[0.16em] text-gold-700">
+                      {fact.label}
+                      {fact.labelEn.trim().toLowerCase() !== fact.label.trim().toLowerCase() ? (
+                        <span
+                          lang="en"
+                          className="ms-2 font-inter text-[0.9em] font-medium tracking-[0.18em] opacity-55"
+                        >
+                          {fact.labelEn}
+                        </span>
+                      ) : null}
+                    </p>
+                    <p
+                      className={cn(
+                        'mt-1.5 font-display font-bold leading-snug text-navy-900',
+                        fact.emphasis ? 'text-[1.35rem]' : 'text-[1.1rem]',
+                      )}
+                    >
+                      {fact.value}
+                    </p>
+                    {fact.note ? (
+                      <p className="mt-1 text-label-xs text-muted">{fact.note}</p>
+                    ) : null}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </Reveal>
+
+      <div className="mt-6 grid gap-6 lg:grid-cols-[minmax(0,0.72fr)_minmax(0,1.28fr)] lg:items-stretch">
         {/* Image + readout */}
         <RevealGroup className="relative order-1 lg:order-none">
           <div className="relative h-full min-h-[22rem] overflow-hidden rounded-[1.75rem] bg-navy-900">

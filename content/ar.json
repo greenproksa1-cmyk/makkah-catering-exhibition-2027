@@ -464,6 +464,16 @@
     "lead": "يستقبل المنتدى صنّاع القرار في منظومة الضيافة والإعاشة، من الفنادق وشركات التموين إلى بعثات الحج والجهات التنظيمية.",
     "hubAr": "أصحاب القرار",
     "hubEn": "Decision Makers",
+    "visitHours": {
+      "label": "أوقات الزيارة",
+      "labelEn": "VISIT HOURS",
+      "value": "١٠ صباحاً – ٥ مساءً",
+      "note": "يومياً خلال أيام المنتدى الثلاثة",
+      "daysLabel": "الأيام",
+      "daysLabelEn": "DAYS",
+      "venueLabel": "المكان",
+      "venueLabelEn": "VENUE"
+    },
     "items": [
       {
         "id": "executive",

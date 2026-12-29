@@ -443,6 +443,16 @@ export function IconCalendar(p: IconProps) {
   );
 }
 
+/** Clock — visit hours. */
+export function IconClock(p: IconProps) {
+  return (
+    <svg {...base} {...p}>
+      <circle cx="12" cy="12" r="8.6" />
+      <path d="M12 7.4V12l3.1 1.9" />
+    </svg>
+  );
+}
+
 /** Lock — risk management. */
 export function IconLock(p: IconProps) {
   return (

@@ -461,6 +461,16 @@
     "lead": "The forum welcomes decision-makers across the hospitality and catering ecosystem, from hotels and catering companies to Hajj missions and regulators.",
     "hubAr": "أصحاب القرار",
     "hubEn": "Decision Makers",
+    "visitHours": {
+      "label": "Visit hours",
+      "labelEn": "VISIT HOURS",
+      "value": "10:00 AM – 5:00 PM",
+      "note": "Daily, on all three forum days",
+      "daysLabel": "Days",
+      "daysLabelEn": "DAYS",
+      "venueLabel": "Venue",
+      "venueLabelEn": "VENUE"
+    },
     "items": [
       {
         "id": "executive",
