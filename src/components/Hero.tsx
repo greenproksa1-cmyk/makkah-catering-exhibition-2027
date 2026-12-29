@@ -5,7 +5,7 @@ import { useRef } from 'react';
 import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion';
 import type { Locale } from '@/lib/i18n';
 import type { Dictionary } from '@/lib/types';
-import { visitorRegisterUrl } from '@/lib/visitor';
+import { chefRegisterUrl, visitorRegisterUrl } from '@/lib/visitor';
 import { Countdown } from './Countdown';
 import { StatFigure } from './CountUp';
 import { Marquee } from './ui/Marquee';
@@ -159,9 +159,12 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
               {dict.event.tagline}
             </motion.p>
 
-            <motion.div {...rise(0.32)} className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+            <motion.div {...rise(0.32)} className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
               <a href={visitorRegisterUrl(locale)} className="btn btn-accent px-8 py-4 text-body-sm">
                 {dict.hero.ctaSecondary}
+              </a>
+              <a href={chefRegisterUrl(locale)} className="btn btn-accent px-8 py-4 text-body-sm">
+                {dict.hero.ctaChef}
               </a>
               <a href="#register" className="btn btn-ghost-dark px-8 py-4 text-body-sm">
                 {dict.hero.ctaPrimary}

@@ -7,7 +7,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import type { Locale } from '@/lib/i18n';
 import type { Dictionary } from '@/lib/types';
-import { visitorRegisterUrl } from '@/lib/visitor';
+import { chefRegisterUrl, visitorRegisterUrl } from '@/lib/visitor';
 import { cn } from '@/lib/cn';
 import { useActiveSection, useScrolledPast } from '@/hooks/useScrollState';
 import { LanguageSwitcher } from './LanguageSwitcher';
@@ -204,6 +204,12 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
               >
                 {dict.hero.ctaSecondary}
               </a>
+              <a
+                href={chefRegisterUrl(locale)}
+                className="btn btn-accent px-5 py-2.5 text-label-xs"
+              >
+                {dict.hero.ctaChef}
+              </a>
               <Link
                 href={registerHref}
                 className={cn(
@@ -303,6 +309,9 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
 
             <a href={visitorRegisterUrl(locale)} className="btn btn-accent mt-8 w-full">
               {isAr ? dict.register.tabs.visitor : dict.register.tabs.visitorEn}
+            </a>
+            <a href={chefRegisterUrl(locale)} className="btn btn-accent mt-3 w-full">
+              {dict.hero.ctaChef}
             </a>
             <Link href={registerHref} className="btn btn-ghost-dark mt-3 w-full">
               {dict.nav.cta}
