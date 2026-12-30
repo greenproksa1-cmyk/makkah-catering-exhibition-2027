@@ -11,12 +11,12 @@ export function localeMetadata(locale: Locale): Metadata {
   const dict = getDictionary(locale);
 
   const ogImage = {
-    url: `${siteUrl}/images/design/makkah-pilgrims.jpg`,
-    width: 1920,
-    height: 1080,
+    url: `${siteUrl}/brand/og-identity.jpg`,
+    width: 1200,
+    height: 630,
     alt: locale === 'ar'
-      ? 'المسجد الحرام والكعبة المشرفة في مكة المكرمة'
-      : 'The Holy Kaaba and Masjid al-Haram in Makkah',
+      ? 'هوية منتدى مكة للإعاشة والتموين الغذائي 2027 — مرافد'
+      : 'Makkah Catering & Food Supply Forum 2027 identity — Marafid',
   };
 
   return {
@@ -88,7 +88,7 @@ export function EventJsonLd({ locale }: { locale: Locale }) {
         endDate: facts.endDate,
         url: `${siteUrl}/${locale}`,
         inLanguage: locale,
-        image: [`${siteUrl}/images/design/makkah-pilgrims.jpg`],
+        image: [`${siteUrl}/brand/og-identity.jpg`],
         location: {
           '@type': 'Place',
           name: locale === 'ar' ? 'قاعة هيلتون مكة للمؤتمرات، مكة المكرمة' : 'Hilton Makkah Convention Hall, Makkah',
