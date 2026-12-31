@@ -112,7 +112,7 @@ export function TargetVisitors({ locale, dict }: { locale: Locale; dict: Diction
               src="/images/design/chef-plating.jpg"
               alt={
                 isAr
-                  ? 'طاهٍ يجهّز طبقاً في مطبخ احترافي'
+                  ? 'طاهي يجهّز طبقاً في مطبخ احترافي'
                   : 'A chef plating a dish in a professional kitchen'
               }
               fill

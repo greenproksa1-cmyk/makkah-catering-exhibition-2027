@@ -26,7 +26,7 @@ export function WhyExhibit({ locale, dict }: { locale: Locale; dict: Dictionary 
               <div className="relative aspect-[4/5] w-full bg-surface-alt">
                 <Image
                   src="/images/design/chef-plating.jpg"
-                  alt={isAr ? 'طاهٍ محترف يجهّز طبقاً في مطبخ إعاشة' : 'A professional chef plating a dish in a catering kitchen'}
+                  alt={isAr ? 'طاهي محترف يجهّز طبقاً في مطبخ إعاشة' : 'A professional chef plating a dish in a catering kitchen'}
                   fill
                   sizes="(max-width: 1024px) 90vw, 34vw"
                   quality={84}
