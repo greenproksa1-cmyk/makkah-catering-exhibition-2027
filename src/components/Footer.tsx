@@ -5,6 +5,7 @@ import Link from 'next/link';
 import type { Locale } from '@/lib/i18n';
 import type { Dictionary } from '@/lib/types';
 import { LanguageSwitcher } from './LanguageSwitcher';
+import { SOCIAL_LINKS, socialLabel } from '@/lib/social';
 import { RevealGroup, RevealItem } from './ui/Motion';
 import { StarMark } from './ui/Ornament';
 
@@ -47,6 +48,14 @@ function IconWhatsApp(props: { className?: string }) {
   return (
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" {...props}>
       <path d="M12.04 2A9.9 9.9 0 0 0 2.1 11.9c0 1.75.46 3.45 1.34 4.95L2 22l5.28-1.38a9.9 9.9 0 0 0 4.76 1.21h.01a9.9 9.9 0 0 0 9.94-9.9A9.9 9.9 0 0 0 12.04 2Zm0 18.02h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.05-.2-.31a8.22 8.22 0 1 1 6.99 3.87Zm4.5-6.16c-.25-.13-1.46-.72-1.68-.8-.23-.08-.39-.13-.56.12-.16.25-.64.8-.78.96-.15.17-.29.19-.53.06a6.7 6.7 0 0 1-1.98-1.22 7.4 7.4 0 0 1-1.37-1.7c-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.44.13-.15.17-.25.25-.42.09-.16.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.47c-.16 0-.42.06-.63.31-.22.25-.83.81-.83 1.98s.85 2.29.97 2.45c.12.16 1.68 2.56 4.06 3.59.57.24 1.01.39 1.36.5.57.18 1.09.15 1.5.09.46-.07 1.41-.58 1.61-1.14.2-.56.2-1.03.14-1.13-.06-.1-.22-.16-.47-.28Z" />
+    </svg>
+  );
+}
+
+function IconSocial({ path, className }: { path: string; className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" className={className}>
+      <path d={path} />
     </svg>
   );
 }
@@ -297,10 +306,36 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
         </div>
 
         <div className="border-t border-white/10 py-6">
-          <div className="flex flex-col items-center justify-between gap-3 sm:flex-row">
+          <div className="flex flex-col items-center gap-5 sm:flex-row sm:justify-between sm:gap-6">
             <p className="text-center text-label-xs text-navy-300 sm:text-start">
               © <span className="tabular">{year}</span> {isAr ? org.nameAr : org.nameEn} — {dict.footer.rights}.
             </p>
+
+            <div className="flex items-center gap-3">
+              <span className="text-label-2xs font-bold uppercase tracking-[0.16em] text-navy-300">
+                {isAr ? 'تابعنا' : 'Follow us'}
+              </span>
+              <ul className="flex items-center gap-2">
+                {SOCIAL_LINKS.map((link) => {
+                  const label = socialLabel(link, locale);
+                  return (
+                    <li key={link.id}>
+                      <a
+                        href={link.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`${label} — ${isAr ? 'يفتح في تبويب جديد' : 'opens in a new tab'}`}
+                        title={label}
+                        className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 bg-white/[0.03] text-navy-100 transition-colors duration-300 hover:border-gold-400/60 hover:bg-white/[0.08] hover:text-gold-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400/60"
+                      >
+                        <IconSocial path={link.path} className="h-[1.05rem] w-[1.05rem]" />
+                      </a>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+
             <Link
               href={`/${locale}/credits`}
               className="text-[0.7rem] text-navy-200 transition-colors hover:text-white"

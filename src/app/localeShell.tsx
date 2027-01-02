@@ -4,6 +4,7 @@ import type { Locale } from '@/lib/i18n';
 import { localeHtmlLang } from '@/lib/i18n';
 import { getDictionary } from '@/lib/dictionary';
 import { getEventFacts, siteUrl } from '@/lib/site';
+import { SOCIAL_LINKS } from '@/lib/social';
 import './globals.css';
 
 /** Builds the per-locale metadata block. */
@@ -89,6 +90,8 @@ export function EventJsonLd({ locale }: { locale: Locale }) {
         url: `${siteUrl}/${locale}`,
         inLanguage: locale,
         image: [`${siteUrl}/brand/og-identity.jpg`],
+        // Ties the event to its own channels so search engines treat them as one entity.
+        sameAs: SOCIAL_LINKS.map((link) => link.href),
         location: {
           '@type': 'Place',
           name: locale === 'ar' ? 'قاعة هيلتون مكة للمؤتمرات، مكة المكرمة' : 'Hilton Makkah Convention Hall, Makkah',
